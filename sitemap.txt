@@ -1,6 +1,6 @@
+http://moran-neko.moe/friends/
 http://moran-neko.moe/moments/
 http://moran-neko.moe/moment/20261220-1
-http://moran-neko.moe/friends/
 http://moran-neko.moe/%E8%A1%A5%E7%BB%99%E7%AB%99%E5%9F%BA%E5%BB%BA/d52dcd89038e/
 http://moran-neko.moe/moment/20261109-1
 http://moran-neko.moe/moment/20261022-1
@@ -178,8 +178,8 @@ http://moran-neko.moe/diary/20250630/
 http://moran-neko.moe/search/
 http://moran-neko.moe/
 http://moran-neko.moe/tags/%E5%9B%9E%E5%BF%86/
-http://moran-neko.moe/tags/%E6%B8%B8%E6%88%8F/
 http://moran-neko.moe/tags/%E9%9A%8F%E8%AE%B0/
+http://moran-neko.moe/tags/%E6%B8%B8%E6%88%8F/
 http://moran-neko.moe/tags/%E6%9D%82%E8%B0%88/
 http://moran-neko.moe/tags/AI/
 http://moran-neko.moe/tags/%E6%97%85%E8%A1%8C/

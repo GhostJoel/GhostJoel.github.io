@@ -2,6 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
+    <loc>http://moran-neko.moe/friends/</loc>
+    
+    <lastmod>2026-12-20</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>http://moran-neko.moe/moments/</loc>
     
     <lastmod>2026-12-20</lastmod>
@@ -12,15 +21,6 @@
   
   <url>
     <loc>http://moran-neko.moe/moment/20261220-1</loc>
-    
-    <lastmod>2026-12-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://moran-neko.moe/friends/</loc>
     
     <lastmod>2026-12-19</lastmod>
     
@@ -1620,14 +1620,14 @@
   </url>
   
   <url>
-    <loc>http://moran-neko.moe/tags/%E6%B8%B8%E6%88%8F/</loc>
+    <loc>http://moran-neko.moe/tags/%E9%9A%8F%E8%AE%B0/</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>http://moran-neko.moe/tags/%E9%9A%8F%E8%AE%B0/</loc>
+    <loc>http://moran-neko.moe/tags/%E6%B8%B8%E6%88%8F/</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
