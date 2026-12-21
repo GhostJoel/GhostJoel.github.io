@@ -172,6 +172,20 @@ body, button, input, textarea {
   box-shadow: 0 4px 20px rgba(169, 213, 205, 0.15);
 }
 
+/* 没有 link 的友链（已失踪/仅保留纪念）：不可点击、变淡，不再抖动 */
+#article-container .flink .flink-list > .flink-list-item.is-offline {
+  opacity: 0.55;
+  filter: grayscale(0.35);
+}
+
+#article-container .flink .flink-list > .flink-list-item.is-offline:hover {
+  animation: none;
+}
+
+#article-container .flink .flink-list > .flink-list-item.is-offline > a {
+  cursor: default;
+}
+
 @keyframes flink-shake {
   0%, 100% { transform: translate(0, 0) rotate(0deg); }
   15% { transform: translate(-3px, 2px) rotate(-0.8deg); }
